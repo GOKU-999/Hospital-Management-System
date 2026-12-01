@@ -1,135 +1,145 @@
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                 HOSPITAL MANAGEMENT SYSTEM             -->
-<!-- ═══════════════════════════════════════════════════════ -->
+# 🏥 MediCore | Hospital Management System
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/JAVA-17%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/ARCHITECTURE-MVC-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DESIGN-REPOSITORY-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-COMPLETED-16A34A?style=for-the-badge" />
+</p>
 
-<img src="https://img.shields.io/badge/JAVA-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/ARCHITECTURE-MVC-00BFA6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PROJECT-EDUCATIONAL-536DFE?style=for-the-badge" />
+<p align="center">
+  <b>A simple, structured and modular hospital management application built with Core Java.</b>
+  <br />
+  Designed to demonstrate clean architecture, object-oriented programming and efficient record management.
+</p>
 
-<br/><br/>
-
-# 🏥 HOSPITAL MANAGEMENT SYSTEM
-
-### `CARE • CONNECT • MANAGE`
-
-**A Core Java MVC-based Hospital Management Application**
-
-A clean, modular and menu-driven application designed to simplify basic hospital record management using Object-Oriented Programming and the Repository Design Pattern.
-
-<br/>
-
-[🚀 View Repository](https://github.com/GOKU-999/Hospital-Management-System) · [💻 Source Code](https://github.com/GOKU-999/Hospital-Management-System/tree/main/src) · [👨‍💻 Developer](https://github.com/GOKU-999)
-
-<br/>
-
-</div>
+<p align="center">
+  <a href="#-overview">Overview</a> •
+  <a href="#-features">Features</a> •
+  <a href="#-architecture">Architecture</a> •
+  <a href="#-installation">Installation</a> •
+  <a href="#-author">Author</a>
+</p>
 
 ---
 
-## ◈ 01 — Project Overview
+## ◈ 01 — Overview
 
-> **Bringing structure to hospital record management through Java.**
+**MediCore** is a console-based Hospital Management System developed using Core Java and the Model-View-Controller (MVC) architectural pattern.
 
-The Hospital Management System is a console-based Java application that provides basic operations for managing patient and doctor records.
+The application provides a structured way to manage hospital patient and doctor records through menu-driven operations.
 
-Built with a modular MVC architecture, the project focuses on clean code organization, reusable components, data validation and exception handling.
+Rather than placing all application logic in a single class, the project follows a modular design that separates data models, business logic, user interaction and data storage.
+
+> **Project Philosophy:** Clean structure. Reusable components. Organized code.
+
+---
+
+## ◈ 02 — Features
 
 <table>
 <tr>
-<td align="center" width="33%">
-<h3>👨‍⚕️</h3>
-<b>Patient Management</b>
-<br/>Patient record operations
+<td width="50%">
+
+### 👤 Patient Management
+
+- Add patient records
+- View all patients
+- Search by patient ID
+- Update patient information
+- Delete patient records
+- Validate patient details
+
 </td>
-<td align="center" width="33%">
-<h3>🩺</h3>
-<b>Doctor Management</b>
-<br/>Doctor record operations
+<td width="50%">
+
+### 🩺 Doctor Management
+
+- Register doctors
+- View all doctors
+- Search by doctor ID
+- Update doctor information
+- Delete doctor records
+- Manage specialization details
+
 </td>
-<td align="center" width="33%">
-<h3>⚙️</h3>
-<b>Modular Architecture</b>
-<br/>Organized Java packages
+</tr>
+<tr>
+<td width="50%">
+
+### ⚙️ Core Functionality
+
+- CRUD operations
+- In-memory data management
+- Input validation
+- Duplicate ID detection
+- Record-not-found handling
+
+</td>
+<td width="50%">
+
+### 🧩 Java Concepts
+
+- Object-Oriented Programming
+- Inheritance and abstraction
+- Encapsulation
+- Generics
+- Custom exceptions
+- Repository pattern
+
 </td>
 </tr>
 </table>
 
-## ◈ 02 — Technology Stack
+---
+
+## ◈ 03 — Technology Stack
 
 | Technology | Purpose |
 |:---|:---|
-| ☕ Java 17+ | Core programming language |
-| 🧩 OOP | Object-oriented design |
-| 🏗️ MVC | Application architecture |
-| 📦 Generics | Reusable repository operations |
-| 🗂️ LinkedHashMap | In-memory record storage |
-| ⚠️ Custom Exceptions | Application error handling |
-| 🛠️ Git & GitHub | Version control |
+| ☕ Core Java | Application development |
+| Java 17+ | Development environment |
+| MVC | Application architecture |
+| Repository Pattern | Data access abstraction |
+| LinkedHashMap | In-memory record storage |
+| VS Code | Development environment |
+| Git & GitHub | Version control |
 
-## ◈ 03 — Core Features
-
-### 🧑‍🤝‍🧑 Patient Management
-
-- ➕ Register new patients
-- 📋 Display patient records
-- 🔍 Search patients by ID
-- ✏️ Update patient information
-- 🗑️ Delete patient records
-
-### 🩺 Doctor Management
-
-- ➕ Register new doctors
-- 📋 Display doctor records
-- 🔍 Search doctors by ID
-- ✏️ Update doctor information
-- 🗑️ Delete doctor records
-
-### 🛡️ Validation & Error Handling
-
-- Validate required fields.
-- Check patient age and phone number.
-- Validate blood group.
-- Prevent duplicate record IDs.
-- Handle missing records using custom exceptions.
+---
 
 ## ◈ 04 — System Architecture
 
-The application follows the **Model-View-Controller (MVC)** architectural pattern with a Repository layer for data operations.
+The application follows the **Model-View-Controller (MVC)** architecture with a Repository layer for data management.
 
 ```mermaid
 flowchart TD
-    A["👤 USER"] --> B["🖥️ CONSOLE VIEW"]
-    B --> C["🎯 CONTROLLER"]
-    C --> D["📦 REPOSITORY"]
-    D --> E[("🗂️ LinkedHashMap")]
-    
-    F["MODEL"] -.-> C
-    G["CUSTOM EXCEPTIONS"] -.-> C
-    
-    style A fill:#102A43,stroke:#00BFA6,color:#FFFFFF
-    style B fill:#102A43,stroke:#00BFA6,color:#FFFFFF
-    style C fill:#102A43,stroke:#536DFE,color:#FFFFFF
-    style D fill:#102A43,stroke:#536DFE,color:#FFFFFF
-    style E fill:#102A43,stroke:#00BFA6,color:#FFFFFF
-    style F fill:#102A43,stroke:#ED8B00,color:#FFFFFF
-    style G fill:#102A43,stroke:#ED8B00,color:#FFFFFF
+    A["👤 User"] --> B["🖥️ Console View"]
+    B --> C["⚙️ Hospital Controller"]
+    C --> D["📦 Repository Layer"]
+    D --> E[("🗃️ LinkedHashMap")]
+    C --> F["📋 Model Layer"]
+    F --> G["Patient"]
+    F --> H["Doctor"]
+    C --> I["⚠️ Custom Exceptions"]
 ```
+
+### Architecture Breakdown
 
 | Layer | Responsibility |
 |:---|:---|
-| Model | Defines Person, Patient and Doctor entities |
+| Model | Defines Patient, Doctor and Person entities |
 | View | Displays menus and accepts user input |
-| Controller | Handles application operations |
-| Repository | Performs CRUD and data management |
+| Controller | Coordinates application operations |
+| Repository | Performs record management operations |
 | Interfaces | Defines generic repository contracts |
-| Exceptions | Handles duplicate and missing records |
+| Exceptions | Handles application-specific errors |
+
+---
 
 ## ◈ 05 — Project Structure
 
 ```text
-Hospital-Management-System/
+HospitalManagementSystem/
 │
 ├── src/
 │   └── hospital/
@@ -163,121 +173,171 @@ Hospital-Management-System/
 └── README.md
 ```
 
-## ◈ 06 — Getting Started
+---
 
-Follow these steps to run the project locally.
+## ◈ 06 — Application Workflow
+
+```mermaid
+flowchart TD
+    A([Start Application]) --> B["Display Main Menu"]
+    B --> C{"Select Operation"}
+    C -->|Patient| D["Patient Management"]
+    C -->|Doctor| E["Doctor Management"]
+    C -->|Exit| F([Exit Application])
+    D --> G["Perform CRUD Operation"]
+    E --> G
+    G --> H["Validate Input"]
+    H --> I["Update Repository"]
+    I --> B
+```
+
+---
+
+## ◈ 07 — Installation & Execution
 
 ### Prerequisites
 
 - Java Development Kit (JDK 17 or later)
-- Visual Studio Code or another Java IDE
+- Visual Studio Code
 - Git
+- Java Extension Pack for VS Code (recommended)
 
-### ① Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/GOKU-999/Hospital-Management-System.git
 ```
 
-### ② Open the project directory
+### 2. Open Project Directory
 
 ```bash
 cd Hospital-Management-System
 ```
 
-### ③ Compile the application
+### 3. Compile the Application
 
 ```bash
 javac -d out -sourcepath src src/hospital/Main.java
 ```
 
-### ④ Execute the application
+### 4. Run the Application
 
 ```bash
 java -cp out hospital.Main
 ```
 
-## ◈ 07 — Application Preview
+---
 
-When the program starts, the console displays a menu similar to this:
+## ◈ 08 — Menu Preview
+
+The application provides a simple console-based interface.
 
 ```text
-╔══════════════════════════════════════════╗
-║                                          ║
-║       🏥 HOSPITAL MANAGEMENT SYSTEM      ║
-║                                          ║
-╠══════════════════════════════════════════╣
-║                                          ║
-║       1. Patient Management              ║
-║       2. Doctor Management               ║
-║       3. Exit                            ║
-║                                          ║
-╚══════════════════════════════════════════╝
+╔══════════════════════════════════════╗
+║                                      ║
+║       HOSPITAL MANAGEMENT SYSTEM     ║
+║                                      ║
+╠══════════════════════════════════════╣
+║                                      ║
+║       1. Patient Management          ║
+║       2. Doctor Management           ║
+║       3. Exit                        ║
+║                                      ║
+╚══════════════════════════════════════╝
 
 Enter your choice:
 ```
 
-## ◈ 08 — OOP Concepts Demonstrated
+---
 
-| Concept | Implementation |
+## ◈ 09 — Validation & Exception Handling
+
+The application implements basic data validation and custom exceptions.
+
+| Validation | Rule |
 |:---|:---|
-| Encapsulation | Private fields and public methods |
-| Inheritance | Patient and Doctor extend Person |
-| Abstraction | Abstract Person class |
-| Polymorphism | Common person-related behavior |
-| Generics | Generic IRepository interface |
-| Exception Handling | Custom runtime exceptions |
-| CRUD | Create, Read, Update and Delete |
+| Patient Age | Between 0 and 120 |
+| Phone Number | Exactly 10 digits |
+| Required Fields | Cannot be blank |
+| Blood Group | Must be valid |
+| Record ID | Must be unique |
+| Record Search | Missing records raise an exception |
 
-## ◈ 09 — Current Limitations
+**Custom Exceptions:**
 
-This is an educational, in-memory implementation.
-
-- No permanent database storage.
-- Records are lost when the application exits.
-- No graphical user interface.
-- No authentication system.
-- No online appointment functionality.
-
-### 🔭 Future Development Roadmap
-
-Potential improvements include:
-
-- [ ] MySQL database integration using JDBC
-- [ ] Permanent record storage
-- [ ] Java Swing / JavaFX interface
-- [ ] Admin and staff authentication
-- [ ] Appointment scheduling
-- [ ] Medical history management
-- [ ] Billing and payment management
-
-## ◈ 10 — Learning Objectives
-
-This project provides practical experience with:
-
-- Core Java programming.
-- Object-Oriented Programming.
-- MVC architecture.
-- Repository design pattern.
-- Generic programming.
-- CRUD implementation.
-- Exception handling.
-- Git and GitHub workflows.
+- `DuplicateRecordException`
+- `RecordNotFoundException`
 
 ---
 
-<div align="center">
+## ◈ 10 — OOP Concepts Implemented
 
-## ✦ BUILT WITH JAVA. DESIGNED FOR LEARNING. ✦
+| Concept | Application |
+|:---|:---|
+| Encapsulation | Private fields and public methods |
+| Inheritance | Patient and Doctor extend Person |
+| Abstraction | Abstract Person superclass |
+| Polymorphism | Shared entity and repository abstractions |
+| Generics | Reusable IRepository and repository implementation |
+| Exception Handling | Custom runtime exceptions |
 
-**Developed by GOKU-999**
+---
 
-[![GitHub](https://img.shields.io/badge/GitHub-GOKU--999-181717?style=for-the-badge&logo=github)](https://github.com/GOKU-999)
+## ◈ 11 — Current Limitations
 
-<br/>
+- Data is stored in memory using `LinkedHashMap`.
+- No permanent database storage.
+- All records are lost when the application closes.
+- The interface is console-based.
+- No authentication system is implemented.
 
-*An academic project exploring modular software design and Core Java.*
+## ◈ 12 — Future Enhancements
 
-**⭐ If you find this project useful, consider starring the repository!**
+- [ ] MySQL database integration using JDBC
+- [ ] Java Swing / JavaFX graphical interface
+- [ ] User login and authentication
+- [ ] Appointment scheduling
+- [ ] Medical history management
+- [ ] Billing and payment management
+- [ ] Permanent patient and doctor records
 
-</div>
+---
+
+## ◈ 13 — Learning Outcomes
+
+This project demonstrates practical knowledge of:
+
+- Core Java programming
+- Object-Oriented Programming
+- MVC architecture
+- Repository design pattern
+- Generic programming
+- Exception handling
+- CRUD operations
+- Modular software development
+- Git and GitHub
+
+---
+
+## ◈ 14 — Author
+
+<p align="center">
+  <b>GOKU-999</b>
+  <br />
+  Java Developer | Computer Science & Engineering Student
+  <br /><br />
+  <a href="https://github.com/GOKU-999">
+    <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://github.com/GOKU-999/Hospital-Management-System">
+    <img src="https://img.shields.io/badge/Repository-Explore%20Project-2563EB?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>Built with ☕ Java and a focus on clean code.</b>
+  <br />
+  <sub>Educational Project • Core Java • MVC Architecture</sub>
+</p>
